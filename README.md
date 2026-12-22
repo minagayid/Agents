@@ -1,5 +1,7 @@
 # Agents
 
+[Find a resource](#quick-reference) · [Check the sources](#sources) · [Contribute](#contributing)
+
 Collections of **skills**, **tools**, **MCP servers**, and **plugins** for your agents.
 
 A curated catalog of resources you can drop into Claude Code, the Claude Agent SDK,
