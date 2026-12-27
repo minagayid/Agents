@@ -8,6 +8,10 @@ A curated catalog of resources you can drop into Claude Code, the Claude Agent S
 Google ADK, OpenAI Agents SDK, and any MCP‑compatible client. Each entry links to its
 upstream source and includes a short description and, where relevant, install commands.
 
+![Agents quick reference showing how to choose a reusable skill](docs/previews/quick-reference.jpg)
+
+*Quick reference · Save [the interactive guide](docs/previews/guide.html) and open it locally to copy the example. Follow the setup steps below first.*
+
 ## Find a skill for an existing project
 
 ```mermaid
