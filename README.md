@@ -8,6 +8,18 @@ A curated catalog of resources you can drop into Claude Code, the Claude Agent S
 Google ADK, OpenAI Agents SDK, and any MCP‑compatible client. Each entry links to its
 upstream source and includes a short description and, where relevant, install commands.
 
+## Find a skill for an existing project
+
+```mermaid
+flowchart LR
+    A["Choose a task"] --> B["Browse catalog"] --> C["Read the source"]
+    B --> D["Check compatibility"]
+    style A fill:#16324f,stroke:#16324f,color:#fff
+    style C fill:#d1fae5,stroke:#0f766e,color:#134e4a
+```
+
+Open the [skill library](skills/library/README.md), choose one task and follow the upstream link. Check the supported client, required permissions and license before installing. Test in an empty workspace first.
+
 ## Contents
 
 | Category | What's in it | Catalog |
